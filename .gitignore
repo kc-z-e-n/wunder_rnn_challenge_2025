@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Envs
+env/
+.venv/
+venv/
+
+# Data (adjust to your needs)
+datasets/
+data/
+*.parquet
+*.pt
+*.pth
+*.pickle
+*.pkl
